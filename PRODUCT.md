@@ -8,7 +8,7 @@ web
 
 ## Users
 
-A mix of three groups, none leading: students and young people who might volunteer, businesses and organizations deciding whether to sponsor an event, and Vancouver residents who want to donate or learn more.
+A mix of three groups, none leading: students and young people who might volunteer, businesses and organizations deciding whether to become a partner, and Vancouver residents who want to donate or learn more.
 
 ## Product Purpose
 
@@ -20,13 +20,13 @@ Run by students and young volunteers who go out in person every two weeks. Not a
 
 ## Operating Context
 
-Outreach nights on East Hastings Street, mostly after dark. Volunteers wear black shirts with the orange logo and the line "Unleash your heroic heart". Sponsors fund events or provide the food.
+Outreach nights on East Hastings Street, mostly after dark. Volunteers wear black shirts with the orange logo and the line "Unleash your heroic heart". Partners fund events or provide supplies, including food.
 
 ## Capabilities and Constraints
 
 - Volunteer registration form posting to a Google Form, with Cloudflare Turnstile verification.
 - Donations through Stripe embedded checkout.
-- Pages: Home, About, Volunteer, Sponsors, Privacy, Terms. An Events page exists but is not linked.
+- Pages: Home, About, Volunteer, Partners, Privacy, Terms. An Events page exists but is not linked.
 - Next.js app with Tailwind and shadcn/ui components.
 
 ## Brand Commitments
@@ -37,13 +37,14 @@ Confirmed by the owner:
 - Keep the hand-lettered #SAVEHASTINGS wordmark (GoodDog font, as on the shirts).
 - Orange stays the main colour.
 - Must not look like a corporate charity.
+- Say "partner", never "sponsor".
 
 ## Evidence on Hand
 
-- Ten outreach photos in `public/` and `public/hero/`.
+- Outreach photos in `public/` and `public/hero/`.
 - Team portraits in `public/team/`.
-- Eight partner logos in `public/partners/`.
-- Stats: 350+ meals monthly, 200+ active volunteers, 8,000+ people supported, 7+ community partners.
+- Partner logos in `public/partners/`. The list is in `lib/site-data.ts`.
+- Stats: 350+ meals monthly, 200+ active volunteers, 8,000+ people supported. The partner count comes from the partner list.
 - No testimonials, press quotes or annual reports. Do not invent any.
 
 ## Product Principles

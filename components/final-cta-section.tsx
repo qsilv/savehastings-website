@@ -30,7 +30,7 @@ export default function FinalCTASection() {
               </Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="border-white/40 text-white">
-              <Link href="/sponsors#become-sponsor">Become a Partner</Link>
+              <Link href="/partners#become-partner">Become a Partner</Link>
             </Button>
           </div>
         </div>

@@ -13,6 +13,10 @@ const nextConfig = {
   typescript: {
     ignoreBuildErrors: true,
   },
+  // The partners page used to live at /sponsors
+  async redirects() {
+    return [{ source: '/sponsors', destination: '/partners', permanent: true }]
+  },
   images: {
     unoptimized: false,
   },

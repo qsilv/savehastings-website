@@ -2,7 +2,7 @@ export const navLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/volunteer", label: "Volunteer" },
-  { href: "/sponsors", label: "Sponsors" },
+  { href: "/partners", label: "Partners" },
 ]
 
 export const socials = {
@@ -11,62 +11,92 @@ export const socials = {
   email: "contact@savehastings.com",
 }
 
-export const sponsors = [
+export interface Partner {
+  name: string
+  /** File in public/partners/. Without one, the partner's name is shown instead. */
+  logo?: string
+  description?: string
+  website?: string
+}
+
+export const partners: Partner[] = [
   {
-    id: 1,
-    name: "Islamic Relief Canada",
-    logo: "/partners/islamicrelief.webp",
-    description: "Humanitarian aid and development projects for people in need.",
-    website: "https://islamicreliefcanada.org/",
-  },
-  {
-    id: 2,
-    name: "IDRF (International Development and Relief Foundation)",
+    name: "IDRF",
     logo: "/partners/idrf.webp",
-    description: "Humanitarian aid and development programs.",
+    description: "International humanitarian aid and development.",
     website: "https://idrf.org/",
   },
   {
-    id: 3,
-    name: "House of Chicken",
-    logo: "/partners/house.jpg",
-    description: "Chicken biryani, chicken karahi, burgers, spicy wings and wraps.",
-    website: "https://www.facebook.com/HouseOfChickenCanada/",
+    name: "Save On Foods",
+    logo: "/partners/saveonfoods.webp",
+    description: "Western Canadian grocery chain.",
+    website: "https://www.saveonfoods.com/",
   },
   {
-    id: 4,
-    name: "Paragon Roofing",
-    logo: "/partners/paragon.webp",
-    description: "Roof repair, inspection, removal, reroofing and installation in BC.",
-    website: "https://www.paragonroofingbc.ca/",
+    name: "Grizzly Cafe",
+    logo: "/partners/grizzly.webp",
+    description: "Specialty coffee in Surrey.",
+    website: "https://grizzlycafe.ca/",
   },
   {
-    id: 5,
-    name: "Sabzi Mandi",
-    logo: "/partners/sabzi.png",
-    description: "Family-owned grocery store chain in Canada.",
-    website: "https://sabzimandicanada.com/",
+    name: "PDG Dental",
+    logo: "/partners/pdg.svg",
+    description: "Pediatric dentistry and orthodontics.",
+    website: "https://www.pdgdental.com/",
   },
   {
-    id: 6,
-    name: "Chicken World",
-    logo: "/partners/chickenworld.webp",
-    description: "Fried chicken and burger chain.",
-    website: "https://www.chickenworldcanada.com/",
+    name: "Taste of Lahore",
+    logo: "/partners/tasteoflahore.webp",
+    description: "Pakistani restaurant in Surrey.",
+    website: "https://tasteoflahoresurrey.ca/",
   },
   {
-    id: 7,
     name: "Global News",
-    logo: "/partners/globalnews.png",
-    description: "News and current affairs division of the Canadian Global Television Network.",
+    logo: "/partners/globalnews.webp",
+    description: "National news network.",
     website: "https://globalnews.ca/",
   },
   {
-    id: 8,
-    name: "Save On Foods",
-    logo: "/partners/saveonfoods.png",
-    description: "Grocery chain carrying more than 2,500 locally made products from more than 2,000 local growers and producers.",
-    website: "https://www.saveonfoods.com/",
+    name: "Uprising Breads Bakery",
+    logo: "/partners/uprising.webp",
+    description: "Bakery and cafe in East Vancouver.",
+    website: "https://uprisingbreads.com/",
+  },
+  {
+    name: "Guildford Smiles",
+    logo: "/partners/guildford.webp",
+    description: "Family dentistry in Surrey.",
+    website: "https://www.guildfordsmilesdentistry.ca/",
+  },
+  {
+    name: "House of Chicken",
+    logo: "/partners/house.jpg",
+    description: "Biryani, karahi, burgers and wings.",
+    website: "https://www.facebook.com/HouseOfChickenCanada/",
+  },
+  {
+    name: "Khyber Chai House",
+    logo: "/partners/khyber.webp",
+    description: "Pakistani cafe in downtown Vancouver.",
+    website: "https://www.khyberchai.com/",
+  },
+  {
+    name: "Paragon Roofing",
+    logo: "/partners/paragon.webp",
+    description: "Roof repair and installation in BC.",
+    website: "https://www.paragonroofingbc.ca/",
+  },
+  {
+    name: "Sabzi Mandi",
+    logo: "/partners/sabzi.png",
+    description: "Family-owned grocery stores.",
+    website: "https://sabzimandicanada.com/",
+  },
+  {
+    name: "Chicken World",
+    logo: "/partners/chickenworld.webp",
+    description: "Fried chicken and burgers.",
+    website: "https://www.chickenworldcanada.com/",
   },
 ]
 
@@ -131,7 +161,7 @@ export const impactStats = [
     description: "People who have received help through our programs.",
   },
   {
-    number: "7+",
+    number: String(partners.length),
     title: "Community partners",
     description: "Organizations and businesses that work with us.",
   },

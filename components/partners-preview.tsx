@@ -1,19 +1,19 @@
 import Link from "next/link"
-import Image from "next/image"
 import { ArrowRight } from "lucide-react"
 
-import { sponsors } from "@/lib/site-data"
+import { partners } from "@/lib/site-data"
 import { Button } from "@/components/ui/button"
+import { PartnerLogo } from "@/components/partner-logo"
 import { SectionHeading } from "@/components/section-heading"
 
-export default function SponsorsPreview() {
+export default function PartnersPreview() {
   return (
     <section className="py-20 md:py-28">
       <div className="container">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
-          <SectionHeading title="Our community partners">These organizations support our work.</SectionHeading>
+          <SectionHeading title="Our community partners">These businesses and organizations support our work with supplies, food and funding.</SectionHeading>
           <Button asChild size="lg" variant="outline" className="shrink-0 self-start md:self-auto">
-            <Link href="/sponsors">
+            <Link href="/partners">
               View All Partners <ArrowRight />
             </Link>
           </Button>
@@ -26,18 +26,12 @@ export default function SponsorsPreview() {
         <div className="logo-track">
           {[false, true].map((duplicate) => (
             <ul key={String(duplicate)} className="flex shrink-0" aria-hidden={duplicate || undefined}>
-              {sponsors.map((sponsor) => (
+              {partners.map((partner) => (
                 <li
-                  key={sponsor.id}
+                  key={partner.name}
                   className="mx-1.5 flex h-24 w-40 shrink-0 items-center justify-center rounded-2xl bg-white p-5 md:mx-3 md:h-32 md:w-60 md:p-6"
                 >
-                  <Image
-                    src={sponsor.logo}
-                    alt={duplicate ? "" : sponsor.name}
-                    width={180}
-                    height={90}
-                    className="max-h-full w-auto object-contain"
-                  />
+                  <PartnerLogo partner={partner} decorative={duplicate} />
                 </li>
               ))}
             </ul>
