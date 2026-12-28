@@ -81,19 +81,10 @@ export const partners: Partner[] = [
     website: "https://www.khyberchai.com/",
   },
   {
-    name: "Langley Dental Centre",
-    logo: "/partners/langley.webp",
-    description: "Family dental clinic in Langley.",
-    website: "https://langleydentist.com/",
-  },
-  {
     name: "Paragon Roofing",
     logo: "/partners/paragon.webp",
     description: "Roof repair and installation in BC.",
     website: "https://www.paragonroofingbc.ca/",
-  },
-  {
-    name: "Al Barakah Butcher",
   },
   {
     name: "Sabzi Mandi",
@@ -106,9 +97,6 @@ export const partners: Partner[] = [
     logo: "/partners/chickenworld.webp",
     description: "Fried chicken and burgers.",
     website: "https://www.chickenworldcanada.com/",
-  },
-  {
-    name: "Uplift Group",
   },
 ]
 
