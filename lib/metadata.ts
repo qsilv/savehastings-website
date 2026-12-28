@@ -35,10 +35,10 @@ export const baseMetadata: Metadata = {
     // Default volunteer image
     images: [
       {
-        url: 'https://www.savehastings.com/hero/hero1.webp',
-        width: 800,
-        height: 550,
-        alt: '#SaveHastings volunteers helping in Vancouver\'s Downtown Eastside',
+        url: 'https://www.savehastings.com/hero/hero3.jpeg',
+        width: 1440,
+        height: 847,
+        alt: 'A #SaveHastings volunteer and a community member on East Hastings Street',
       }
     ],
   },
@@ -52,7 +52,7 @@ export function createMetadata({
   keywords = [],
   useDefaultImage = true,
   ogImage,
-  ogImageAlt = '#SaveHastings volunteers helping in Vancouver\'s Downtown Eastside',
+  ogImageAlt = 'A #SaveHastings volunteer and a community member on East Hastings Street',
   pagePath = '',
 }: {
   title: string;

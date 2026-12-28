@@ -24,7 +24,7 @@ export default function TermsOfServicePage() {
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight">Terms of Service</h1>
           <p className="text-muted-foreground">Last updated: {new Date().toLocaleDateString()}</p>
           <p className="text-lg text-muted-foreground">
-            Welcome to #SAVEHASTINGS. By accessing or using our website, volunteering, sponsoring, or donating, you
+            Welcome to #SAVEHASTINGS. By accessing or using our website, volunteering, partnering with us, or donating, you
             agree to these Terms. If you do not agree, please do not use our services.
           </p>
         </header>
@@ -59,7 +59,7 @@ export default function TermsOfServicePage() {
         </section>
 
         <section className="space-y-4">
-          <h2 className="text-2xl font-semibold">4. Donations & Sponsorships</h2>
+          <h2 className="text-2xl font-semibold">4. Donations & Partnerships</h2>
           <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
             <li>
               Donations are processed securely by third-party providers (e.g., Stripe). We do not store complete payment
@@ -69,7 +69,7 @@ export default function TermsOfServicePage() {
               Unless required by law, donations are generally non-refundable; if you made an error, please contact us at
               <a className="underline ml-1" href="mailto:contact@savehastings.com">contact@savehastings.com</a> and we will review on a case-by-case basis.
             </li>
-            <li>Sponsorship recognition is subject to our mission values and space/format constraints.</li>
+            <li>Partner recognition is subject to our mission values and space/format constraints.</li>
           </ul>
         </section>
 

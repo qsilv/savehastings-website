@@ -1,12 +1,13 @@
 import Image from "next/image"
 
 import { SectionHeading } from "@/components/section-heading"
+import { partners } from "@/lib/site-data"
 
 const stats = [
   { value: "350+", label: "Meals monthly" },
   { value: "200+", label: "Active volunteers" },
   { value: "8,000+", label: "People supported" },
-  { value: "7+", label: "Community partners" },
+  { value: String(partners.length), label: "Community partners" },
 ]
 
 export default function ImpactSection() {
@@ -15,7 +16,7 @@ export default function ImpactSection() {
       <div className="container grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
         <div className="relative order-2 aspect-[7/5] overflow-hidden rounded-3xl shadow-[0_24px_48px_-24px_rgb(60_30_0/0.55)] lg:order-1">
           <Image
-            src="/impact.png"
+            src="/impact.webp"
             alt="Volunteers distributing meals in the community"
             fill
             sizes="(max-width: 1024px) 100vw, 50vw"
@@ -24,7 +25,7 @@ export default function ImpactSection() {
         </div>
 
         <div className="order-1 lg:order-2">
-          <SectionHeading title="Our impact">Our volunteers and sponsors make these numbers possible.</SectionHeading>
+          <SectionHeading title="Our impact">Our volunteers and partners make these numbers possible.</SectionHeading>
 
           <dl className="mt-10 grid grid-cols-2 gap-x-8 border-t border-foreground/20">
             {stats.map((s) => (

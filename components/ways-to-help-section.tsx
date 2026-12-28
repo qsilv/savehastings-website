@@ -12,9 +12,9 @@ const ways = [
   { title: "Volunteer", description: "Join our volunteer team at a bi-weekly event.", href: "/volunteer" },
   { title: "Donate", description: "Your donation pays for meals and supplies.", isModal: true },
   {
-    title: "Become a sponsor",
-    description: "Fund an event or provide food as a business partner.",
-    href: "/sponsors#become-sponsor",
+    title: "Become a partner",
+    description: "Provide supplies or food, or fund an event, as a business.",
+    href: "/partners#become-partner",
   },
   {
     title: "Spread awareness",
