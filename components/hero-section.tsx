@@ -7,6 +7,7 @@ import PhotoStack from "@/components/photo-stack"
 
 const heroPhotos = [
   { src: "/hero/hero1.webp", alt: "Volunteers helping at a community event", caption: "Setting up" },
+  { src: "/hero/hero2.jpg", alt: "Volunteers distributing meals", caption: "Serving dinner" },
   { src: "/hero/hero4.jpeg", alt: "Community support in action", caption: "Sorting clothes" },
   { src: "/hero/hero3.jpeg", alt: "A volunteer and a community member sharing a meal", caption: "Sharing pizza" },
 ]

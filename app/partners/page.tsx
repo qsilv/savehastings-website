@@ -102,8 +102,8 @@ export default function PartnersPage() {
               </div>
               <div className="relative min-h-[20rem]">
                 <Image
-                  src="/hero/hero4.jpeg"
-                  alt="Volunteers sorting donated clothing at a night event"
+                  src="/sponsor1.jpeg"
+                  alt="A volunteer in an IDRF vest at a night event on East Hastings Street"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover"

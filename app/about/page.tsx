@@ -50,15 +50,29 @@ export default function AboutPage() {
       {/* Story */}
       <section className="pb-20 md:pb-28">
         <div className="container grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
-          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl">
-            <Image
-              src="/hero/hero1.webp"
-              alt="Volunteers at a daytime event, one wearing a shirt that says Volunteer over an orange heart"
-              fill
-              sizes="(max-width: 1024px) 100vw, 50vw"
-              className="object-cover"
-              priority
-            />
+          <div className="relative mx-auto w-full max-w-xl pb-10 pr-8 sm:pr-16">
+            <div className="relative aspect-[4/3] -rotate-2 overflow-hidden rounded-3xl shadow-photo">
+              <Image
+                src="/tempabout1.jpeg"
+                alt="Volunteers working in the community"
+                fill
+                sizes="(max-width: 1024px) 100vw, 45vw"
+                className="object-cover"
+                priority
+                quality={80}
+              />
+            </div>
+            <div className="tape absolute bottom-0 right-0 w-2/5 rotate-6 rounded-md bg-[#f6efe2] p-2 shadow-photo">
+              <div className="relative aspect-[4/5] overflow-hidden rounded-sm">
+                <Image
+                  src="/about1.png"
+                  alt="Volunteers gathering before an outreach night"
+                  fill
+                  sizes="(max-width: 1024px) 40vw, 18vw"
+                  className="object-cover"
+                />
+              </div>
+            </div>
           </div>
 
           <div>
@@ -159,8 +173,8 @@ export default function AboutPage() {
             </div>
             <div className="relative min-h-[20rem]">
               <Image
-                src="/impact.webp"
-                alt="Volunteers handing pizza to a person on East Hastings Street"
+                src="/about2.jpeg"
+                alt="A volunteer giving a thumbs up and holding a tray of food"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
