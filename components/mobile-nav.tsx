@@ -3,12 +3,12 @@
 import { useState } from "react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
-import { ArrowUpRight, Menu } from "lucide-react"
+import { ArrowUpRight, Menu, X } from "lucide-react"
 
 import { cn } from "@/lib/utils"
 import { navLinks, socials } from "@/lib/site-data"
 import { Button } from "@/components/ui/button"
-import { Sheet, SheetContent, SheetDescription, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
+import { Sheet, SheetClose, SheetContent, SheetDescription, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
 import DonationButton from "@/components/donation-button"
 
 /** Full-height mobile menu. Closes itself on navigation. */
@@ -19,7 +19,7 @@ export default function MobileNav() {
   return (
     <Sheet open={open} onOpenChange={setOpen}>
       <SheetTrigger asChild>
-        <Button variant="ghost" size="icon" className="md:hidden">
+        <Button variant="ghost" size="icon" className="size-11 md:hidden">
           <Menu className="!size-5" />
           <span className="sr-only">Open menu</span>
         </Button>
@@ -27,6 +27,13 @@ export default function MobileNav() {
 
       <SheetContent side="right" className="flex w-full flex-col border-l-0 bg-background p-6 sm:max-w-md">
         <SheetTitle className="wordmark text-3xl">#SAVEHASTINGS</SheetTitle>
+        {/* Sits exactly where the menu button is, so the same tap opens and closes it */}
+        <SheetClose asChild>
+          <Button variant="ghost" size="icon" className="absolute right-[21px] top-[18px] size-11">
+            <X className="!size-6" />
+            <span className="sr-only">Close menu</span>
+          </Button>
+        </SheetClose>
         <SheetDescription className="sr-only">Site navigation</SheetDescription>
 
         <nav className="mt-8 flex flex-col" aria-label="Mobile">
