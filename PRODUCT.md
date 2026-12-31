@@ -12,11 +12,11 @@ A mix of three groups, none leading: students and young people who might volunte
 
 ## Product Purpose
 
-The website of #SAVEHASTINGS, a youth-led volunteer group founded by students in 2023. Volunteers hold events every two weeks on East Hastings Street in Vancouver's Downtown Eastside, where they hand out meals and supplies to people experiencing homelessness. The site succeeds when a first-time visitor signs up to volunteer or donates. Both actions carry equal weight.
+The website of #SAVEHASTINGS, a youth-led volunteer group founded by students in 2023. Volunteers hold events on East Hastings Street in Vancouver's Downtown Eastside, where they hand out meals and supplies to people experiencing homelessness. The site succeeds when a first-time visitor signs up to volunteer or donates. Both actions carry equal weight.
 
 ## Positioning
 
-Run by students and young volunteers who go out in person every two weeks. Not a large agency.
+Run by students and young volunteers who go out in person. Not a large agency. Do not state how often events run.
 
 ## Operating Context
 

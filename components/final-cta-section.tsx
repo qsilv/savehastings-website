@@ -21,7 +21,7 @@ export default function FinalCTASection() {
         <div className="mx-auto flex max-w-3xl flex-col items-center px-6 pb-14 pt-64 text-center text-white md:pb-20 md:pt-[26rem]">
           <h2 className="text-4xl font-extrabold leading-[1.02] tracking-tight sm:text-6xl">Join our movement</h2>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/85 md:text-xl">
-            We hold events on East Hastings every two weeks. Come out with us, or donate to pay for meals and supplies.
+            We hold events on East Hastings Street. Come out with us, or donate to pay for meals and supplies.
           </p>
 
           <div className="mt-9 flex w-full flex-col justify-center gap-3 sm:w-auto sm:flex-row">
