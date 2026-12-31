@@ -10,7 +10,7 @@ import { impactStats, team } from "@/lib/site-data"
 import { createMetadata } from "@/lib/metadata"
 
 export const metadata = createMetadata({
-  title: 'About #SAVEHASTINGS - Our Mission & Team | Vancouver DTES',
+  title: 'About #SAVEHASTINGS - Our Mission | Vancouver DTES',
   description: 'Learn about our youth-led movement supporting the homeless population in Vancouver\'s Downtown Eastside through community-driven initiatives and direct support.',
   keywords: ['about SAVEHASTINGS', 'Vancouver homelessness mission', 'DTES support team', 'community volunteering', 'Vancouver homelessness'],
   useDefaultImage: true, // Use the volunteer image
@@ -31,6 +31,9 @@ const joinWays = [
   { title: "Become a partner", text: "Provide supplies, food or funding as a business." },
   { title: "Attend an event", text: "Come to a community event or fundraiser." },
 ]
+
+// The team section is hidden for now. Set to true to show it again.
+const SHOW_TEAM = false
 
 const sortedTeam = [...team].sort((a, b) => a.name.localeCompare(b.name))
 
@@ -130,18 +133,20 @@ export default function AboutPage() {
       </section>
 
       {/* Team */}
-      <section className="pb-20 md:pb-28">
-        <div className="container">
-          <SectionHeading title="Our team" />
-          <ul className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
-            {sortedTeam.map((member) => (
-              <li key={member.name}>
-                <TeamMemberCard member={member} />
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+      {SHOW_TEAM && (
+        <section className="pb-20 md:pb-28">
+          <div className="container">
+            <SectionHeading title="Our team" />
+            <ul className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
+              {sortedTeam.map((member) => (
+                <li key={member.name}>
+                  <TeamMemberCard member={member} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {/* Join */}
       <section className="px-3 pb-6 md:px-6">
