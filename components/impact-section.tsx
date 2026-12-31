@@ -14,7 +14,7 @@ export default function ImpactSection() {
   return (
     <section className="paper py-20 md:py-28">
       <div className="container grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
-        <div className="relative order-2 aspect-[7/5] overflow-hidden rounded-3xl shadow-[0_24px_48px_-24px_rgb(60_30_0/0.55)] lg:order-1">
+        <div className="relative order-2 aspect-[7/5] overflow-hidden rounded-3xl shadow-[0_24px_48px_-24px_rgb(60_30_0/0.55)]">
           <Image
             src="/impact.webp"
             alt="Volunteers distributing meals in the community"
@@ -24,7 +24,7 @@ export default function ImpactSection() {
           />
         </div>
 
-        <div className="order-1 lg:order-2">
+        <div className="order-1">
           <SectionHeading title="Our impact">Our volunteers and partners make these numbers possible.</SectionHeading>
 
           <dl className="mt-10 grid grid-cols-2 gap-x-8 border-t border-foreground/20">

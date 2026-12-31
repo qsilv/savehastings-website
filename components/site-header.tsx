@@ -42,7 +42,7 @@ export default function SiteHeader() {
 
         <nav className="mx-auto hidden items-center gap-1 md:flex" aria-label="Main">
           {navLinks.map((link) => {
-            const active = link.href === "/" ? pathname === "/" : pathname.startsWith(link.href)
+            const active = pathname === link.href
             return (
               <Link
                 key={link.href}

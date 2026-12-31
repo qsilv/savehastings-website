@@ -14,28 +14,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
-      url: `${baseUrl}/about`,
-      lastModified: currentDate,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
       url: `${baseUrl}/volunteer`,
       lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 0.9,
-    },
-    // {
-    //   url: `${baseUrl}/events`,
-    //   lastModified: currentDate,
-    //   changeFrequency: 'daily',
-    //   priority: 0.9,
-    // },
-    {
-      url: `${baseUrl}/partners`,
-      lastModified: currentDate,
-      changeFrequency: 'monthly',
-      priority: 0.7,
     },
     // Add any additional URLs your site has
   ]

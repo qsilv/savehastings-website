@@ -31,7 +31,7 @@ export default function MobileNav() {
 
         <nav className="mt-8 flex flex-col" aria-label="Mobile">
           {navLinks.map((link) => {
-            const active = link.href === "/" ? pathname === "/" : pathname.startsWith(link.href)
+            const active = pathname === link.href
             return (
               <Link
                 key={link.href}

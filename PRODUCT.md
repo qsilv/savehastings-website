@@ -26,7 +26,7 @@ Outreach nights on East Hastings Street, mostly after dark. Volunteers wear blac
 
 - Volunteer registration form posting to a Google Form, with Cloudflare Turnstile verification.
 - Donations through Stripe embedded checkout.
-- Pages: Home, About, Volunteer, Partners, Privacy, Terms. An Events page exists but is not linked.
+- Pages: Home (a single page with About, Partners and Become a partner sections), Volunteer (the form), Privacy, Terms, and the donation thank-you page.
 - Next.js app with Tailwind and shadcn/ui components.
 
 ## Brand Commitments

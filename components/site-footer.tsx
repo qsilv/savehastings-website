@@ -47,7 +47,7 @@ export default function SiteFooter() {
                     href={link.href}
                     className="group inline-flex items-center gap-1 text-lg text-foreground/80 transition-colors hover:text-primary"
                   >
-                    {link.label === "About" ? "About Us" : link.label}
+                    {link.label}
                     <ArrowUpRight className="size-4 -translate-x-1 opacity-0 transition-all group-hover:translate-x-0 group-hover:opacity-100" />
                   </Link>
                 </li>

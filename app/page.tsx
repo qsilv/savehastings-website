@@ -1,8 +1,8 @@
 import HeroSection from "@/components/hero-section"
-import MissionSection from "@/components/mission-section"
+import AboutSection from "@/components/about-section"
 import ImpactSection from "@/components/impact-section"
-import WaysToHelpSection from "@/components/ways-to-help-section"
-import PartnersPreview from "@/components/partners-preview"
+import PartnersSection from "@/components/partners-section"
+import BecomePartnerSection from "@/components/become-partner-section"
 import FinalCTASection from "@/components/final-cta-section"
 import { createMetadata } from '@/lib/metadata'
 
@@ -17,10 +17,10 @@ export default function HomePage() {
   return (
     <>
       <HeroSection />
-      <MissionSection />
+      <AboutSection />
       <ImpactSection />
-      <WaysToHelpSection />
-      <PartnersPreview />
+      <PartnersSection />
+      <BecomePartnerSection />
       <FinalCTASection />
     </>
   )

@@ -1,8 +1,7 @@
 export const navLinks = [
-  { href: "/", label: "Home" },
-  { href: "/about", label: "About" },
+  { href: "/#about", label: "About" },
+  { href: "/#partners", label: "Partners" },
   { href: "/volunteer", label: "Volunteer" },
-  { href: "/partners", label: "Partners" },
 ]
 
 export const socials = {
@@ -109,7 +108,8 @@ export interface TeamMember {
 }
 
 // One list for the whole team. To add someone, add an entry here and put
-// their photo in public/team/. The About page sorts the list by name.
+// their photo in public/team/. The team is not shown on the site at the moment;
+// components/team-member-card.tsx renders one person.
 export const team: TeamMember[] = [
   {
     name: "Sumit Virdi",
@@ -142,27 +142,4 @@ export const team: TeamMember[] = [
   { name: "William Zhu", role: "Fundraising", image: "/team/william.jpg" },
   { name: "Mazen Khalil", role: "On-Site Leader", image: "/team/mazen.jpeg" },
   { name: "Nour M.", role: "Digital Content", image: "/team/nour.png" },
-]
-
-export const impactStats = [
-  {
-    number: "350+",
-    title: "Meals monthly",
-    description: "Meals our volunteers prepare and serve through mobile food services.",
-  },
-  {
-    number: "200+",
-    title: "Active volunteers",
-    description: "Community members who give their time and skills.",
-  },
-  {
-    number: "8,000+",
-    title: "People supported",
-    description: "People who have received help through our programs.",
-  },
-  {
-    number: String(partners.length),
-    title: "Community partners",
-    description: "Organizations and businesses that work with us.",
-  },
 ]
