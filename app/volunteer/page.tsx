@@ -44,7 +44,7 @@ export default function VolunteerPage() {
             <div className="p-7 md:p-9">
               <h2 className="text-3xl font-extrabold tracking-tight">What to expect</h2>
               <p className="mt-4 leading-relaxed text-muted-foreground">
-                You'll join a team of volunteers at our events. Each position asks for 4-5 hours every two weeks.
+                You'll join a team of volunteers at our events.
               </p>
               <dl className="mt-6 border-t border-foreground/20">
                 {perks.map((perk) => (

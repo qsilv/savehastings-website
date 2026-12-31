@@ -40,7 +40,7 @@ export default function AboutSection() {
               essential resources.
             </p>
             <p>
-              We hold events every two weeks on East Hastings Street, where we hand out meals and supplies and spend
+              We hold events on East Hastings Street, where we hand out meals and supplies and spend
               time with the people we meet. We treat everyone with dignity and respect.
             </p>
           </div>
