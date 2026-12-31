@@ -8,6 +8,7 @@ import PhotoStack from "@/components/photo-stack"
 const heroPhotos = [
   { src: "/hero/hero1.webp", alt: "Volunteers helping at a community event", caption: "Setting up" },
   { src: "/hero/hero2.jpg", alt: "Volunteers distributing meals", caption: "Serving dinner" },
+  { src: "/about2.jpeg", alt: "A volunteer giving a thumbs up and holding a tray of food", caption: "Food's ready" },
   { src: "/hero/hero4.jpeg", alt: "Community support in action", caption: "Sorting clothes" },
   { src: "/hero/hero3.jpeg", alt: "A volunteer and a community member sharing a meal", caption: "Sharing pizza" },
 ]
@@ -31,13 +32,10 @@ export default function HeroSection() {
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Button asChild size="lg">
                 <Link href="/volunteer">
-                  Get Involved <ArrowRight />
+                  Volunteer With Us <ArrowRight />
                 </Link>
               </Button>
-              <DonationButton size="lg" variant="outline" className="md:hidden" />
-              <Button asChild size="lg" variant="outline" className="hidden md:inline-flex">
-                <Link href="/partners">Become a Partner</Link>
-              </Button>
+              <DonationButton size="lg" variant="outline" />
             </div>
           </div>
 

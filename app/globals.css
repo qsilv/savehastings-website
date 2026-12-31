@@ -146,7 +146,8 @@
     width: max-content;
     animation: logo-scroll 45s linear infinite;
   }
-  .logo-scroller:focus-visible .logo-track {
+  .logo-scroller:focus-visible .logo-track,
+  .logo-scroller:focus-within .logo-track {
     animation-play-state: paused;
   }
   /* Pause on hover only where a real pointer exists, so a tap on a phone
